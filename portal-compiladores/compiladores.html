@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Portal Web – Teoría de Compiladores</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css"/>
+<script defer src="assets/script.js"></script>
+</head>
+<body>
+
+<nav class="nav">
+  <a class="brand" href="index.html" aria-label="Ir a portada"><img src="assets/logo-unibe.png" alt="UNIBE" style="height:22px; vertical-align:middle; margin-right:8px">Compiladores</a>
+  <button class="nav-toggle" aria-expanded="false" aria-label="Abrir menú" onclick="toggleMenu()">☰</button>
+  <ul class="nav-menu" id="nav-menu">
+    <li><a href="index.html">Portada</a></li>
+    <li><a href="definiciones.html">Definiciones y Vínculos</a></li>
+    <li><a href="estructura.html">Estructura de un Compilador</a></li>
+    <li><a href="generacion-codigo.html">Generación de Código</a></li>
+    <li><a href="fases.html">Fases de Compilación</a></li>
+    <li><a href="compiladores.html">Compiladores Actuales</a></li>
+    <li><a href="referencias.html">Referencias</a></li>
+  </ul>
+  <button class="mode-toggle" aria-label="Cambiar tema" onclick="toggleTheme()">🌗</button>
+</nav>
+
+<main class="container">
+  <article class="prose">
+    <h1>Compiladores empleados en la actualidad</h1>
+    <ul class="cards">
+      <li class="mini-card"><h3>GCC</h3><p>Conjunto de compiladores para C/C++ y más. Amplio soporte de plataformas.</p></li>
+      <li class="mini-card"><h3>Clang/LLVM</h3><p>Front-end Clang con back-ends de LLVM; IR de alto nivel y toolchain modular.</p></li>
+      <li class="mini-card"><h3>MSVC</h3><p>Compilador de Microsoft para C/C++ con integración en Visual Studio.</p></li>
+      <li class="mini-card"><h3>javac</h3><p>Compilador de Java a bytecode (JVM).</p></li>
+      <li class="mini-card"><h3>kotlinc</h3><p>Compila Kotlin a JVM/JS/Native según el destino elegido.</p></li>
+      <li class="mini-card"><h3>rustc</h3><p>Compilador de Rust basado en LLVM.</p></li>
+      <li class="mini-card"><h3>go</h3><p>Toolchain de Go, compila a binarios nativos y administra módulos.</p></li>
+      <li class="mini-card"><h3>swiftc</h3><p>Compilador de Swift con back-ends de LLVM.</p></li>
+      <li class="mini-card"><h3>tsc</h3><p>Transpilador de TypeScript a JavaScript (fase de verificación estática).</p></li>
+    </ul>
+    <p>También existen compiladores académicos/didácticos y <em>JITs</em> (por ejemplo, en máquinas virtuales) que aplican optimizaciones en tiempo de ejecución.</p>
+  </article>
+</main>
+
+<footer class="footer">
+  <p>© 2025 Portal Web – Teoría de Compiladores · Proyecto académico</p>
+</footer>
+
+</body>
+</html>

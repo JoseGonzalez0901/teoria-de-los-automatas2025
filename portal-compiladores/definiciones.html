@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Portal Web – Teoría de Compiladores</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css"/>
+<script defer src="assets/script.js"></script>
+</head>
+<body>
+
+<nav class="nav">
+  <a class="brand" href="index.html" aria-label="Ir a portada"><img src="assets/logo-unibe.png" alt="UNIBE" style="height:22px; vertical-align:middle; margin-right:8px">Compiladores</a>
+  <button class="nav-toggle" aria-expanded="false" aria-label="Abrir menú" onclick="toggleMenu()">☰</button>
+  <ul class="nav-menu" id="nav-menu">
+    <li><a href="index.html">Portada</a></li>
+    <li><a href="definiciones.html">Definiciones y Vínculos</a></li>
+    <li><a href="estructura.html">Estructura de un Compilador</a></li>
+    <li><a href="generacion-codigo.html">Generación de Código</a></li>
+    <li><a href="fases.html">Fases de Compilación</a></li>
+    <li><a href="compiladores.html">Compiladores Actuales</a></li>
+    <li><a href="referencias.html">Referencias</a></li>
+  </ul>
+  <button class="mode-toggle" aria-label="Cambiar tema" onclick="toggleTheme()">🌗</button>
+</nav>
+
+<main class="container">
+  <article class="prose">
+    <h1>Definiciones y vínculo con Autómatas y Lenguajes Formales</h1>
+    <p><strong>Compilador:</strong> es un programa que traduce código fuente escrito en un <em>lenguaje de alto nivel</em> a un <em>lenguaje de bajo nivel</em> (típicamente código máquina u otro formato ejecutable), realizando análisis, verificación semántica, optimización y generación de código.</p>
+    <p><strong>Teoría de Autómatas y Lenguajes Formales (ALF):</strong> provee los fundamentos matemáticos para el análisis del código fuente.</p>
+    <ul>
+      <li><em>Autómatas finitos</em> y <em>expresiones regulares</em> sustentan el <strong>análisis léxico</strong> (tokenización).</li>
+      <li><em>Gramáticas libres de contexto</em> y <em>autómatas con pila</em> fundamentan el <strong>análisis sintáctico</strong> (parsing).</li>
+      <li><em>Árboles de sintaxis abstracta</em> (AST) y <em>atributos semánticos</em> se usan para <strong>verificación semántica</strong> y <strong>generación de código intermedio</strong>.</li>
+    </ul>
+    <p>Así, la ALF no solo define qué lenguajes son reconocibles, sino que guía la construcción de analizadores eficientes y correctos.</p>
+  </article>
+</main>
+
+<footer class="footer">
+  <p>© 2025 Portal Web – Teoría de Compiladores · Proyecto académico</p>
+</footer>
+
+</body>
+</html>

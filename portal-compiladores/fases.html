@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Portal Web – Teoría de Compiladores</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css"/>
+<script defer src="assets/script.js"></script>
+</head>
+<body>
+
+<nav class="nav">
+  <a class="brand" href="index.html" aria-label="Ir a portada"><img src="assets/logo-unibe.png" alt="UNIBE" style="height:22px; vertical-align:middle; margin-right:8px">Compiladores</a>
+  <button class="nav-toggle" aria-expanded="false" aria-label="Abrir menú" onclick="toggleMenu()">☰</button>
+  <ul class="nav-menu" id="nav-menu">
+    <li><a href="index.html">Portada</a></li>
+    <li><a href="definiciones.html">Definiciones y Vínculos</a></li>
+    <li><a href="estructura.html">Estructura de un Compilador</a></li>
+    <li><a href="generacion-codigo.html">Generación de Código</a></li>
+    <li><a href="fases.html">Fases de Compilación</a></li>
+    <li><a href="compiladores.html">Compiladores Actuales</a></li>
+    <li><a href="referencias.html">Referencias</a></li>
+  </ul>
+  <button class="mode-toggle" aria-label="Cambiar tema" onclick="toggleTheme()">🌗</button>
+</nav>
+
+<main class="container">
+  <article class="prose">
+    <h1>Fases del proceso de compilación</h1>
+    <ol>
+      <li><strong>Análisis léxico:</strong> convierte la secuencia de caracteres en <em>tokens</em> usando autómatas finitos/expresiones regulares.</li>
+      <li><strong>Análisis sintáctico:</strong> verifica la estructura del lenguaje según una gramática (LL, LR, etc.) y construye el AST.</li>
+      <li><strong>Análisis semántico:</strong> chequea tipos, ámbitos, usos de identificadores y restricciones del lenguaje.</li>
+      <li><strong>Generación de IR:</strong> transforma el AST a una representación intermedia adecuada.</li>
+      <li><strong>Optimización:</strong> aplicadas sobre la IR (y/o el código objeto) para mejorar rendimiento/espacio.</li>
+      <li><strong>Generación de código objeto:</strong> selección de instrucciones, asignación de registros y ensamblado.</li>
+      <li><strong>Enlazado (linking):</strong> combina objetos/bibliotecas y resuelve símbolos para producir el ejecutable.</li>
+    </ol>
+    <p>Estas fases pueden superponerse o iterar dependiendo del diseño del compilador.</p>
+  </article>
+</main>
+
+<footer class="footer">
+  <p>© 2025 Portal Web – Teoría de Compiladores · Proyecto académico</p>
+</footer>
+
+</body>
+</html>

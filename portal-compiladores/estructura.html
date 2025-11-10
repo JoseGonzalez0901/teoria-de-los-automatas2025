@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Portal Web – Teoría de Compiladores</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css"/>
+<script defer src="assets/script.js"></script>
+</head>
+<body>
+
+<nav class="nav">
+  <a class="brand" href="index.html" aria-label="Ir a portada"><img src="assets/logo-unibe.png" alt="UNIBE" style="height:22px; vertical-align:middle; margin-right:8px">Compiladores</a>
+  <button class="nav-toggle" aria-expanded="false" aria-label="Abrir menú" onclick="toggleMenu()">☰</button>
+  <ul class="nav-menu" id="nav-menu">
+    <li><a href="index.html">Portada</a></li>
+    <li><a href="definiciones.html">Definiciones y Vínculos</a></li>
+    <li><a href="estructura.html">Estructura de un Compilador</a></li>
+    <li><a href="generacion-codigo.html">Generación de Código</a></li>
+    <li><a href="fases.html">Fases de Compilación</a></li>
+    <li><a href="compiladores.html">Compiladores Actuales</a></li>
+    <li><a href="referencias.html">Referencias</a></li>
+  </ul>
+  <button class="mode-toggle" aria-label="Cambiar tema" onclick="toggleTheme()">🌗</button>
+</nav>
+
+<main class="container">
+  <article class="prose">
+    <h1>Estructura típica de un compilador</h1>
+    <p>Un compilador moderno suele organizarse en <strong>frente</strong> (front-end), <strong>medio</strong> (middle-end) y <strong>fondo</strong> (back-end):</p>
+
+    <div class="diagram">
+      <svg viewBox="0 0 900 240" role="img" aria-label="Diagrama de bloques de un compilador">
+        <defs>
+          <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+            <feDropShadow dx="0" dy="2" stdDeviation="3" flood-opacity="0.25"/>
+          </filter>
+        </defs>
+        <rect x="20" y="30" width="260" height="160" rx="14" class="blk" filter="url(#shadow)"/>
+        <text x="150" y="65" text-anchor="middle" class="blk-title">Front-end</text>
+        <text x="150" y="95" text-anchor="middle" class="blk-text">Léxico + Sintáctico</text>
+        <text x="150" y="120" text-anchor="middle" class="blk-text">Semántico</text>
+        <text x="150" y="145" text-anchor="middle" class="blk-text">AST / IR</text>
+
+        <rect x="320" y="30" width="260" height="160" rx="14" class="blk" filter="url(#shadow)"/>
+        <text x="450" y="65" text-anchor="middle" class="blk-title">Middle-end</text>
+        <text x="450" y="95" text-anchor="middle" class="blk-text">Optimizaciones</text>
+        <text x="450" y="120" text-anchor="middle" class="blk-text">Análisis de datos</text>
+
+        <rect x="620" y="30" width="260" height="160" rx="14" class="blk" filter="url(#shadow)"/>
+        <text x="750" y="65" text-anchor="middle" class="blk-title">Back-end</text>
+        <text x="750" y="95" text-anchor="middle" class="blk-text">Selección/planif. de instrucciones</text>
+        <text x="750" y="120" text-anchor="middle" class="blk-text">Asignación de registros</text>
+        <text x="750" y="145" text-anchor="middle" class="blk-text">Generación de código</text>
+
+        <line x1="280" y1="110" x2="320" y2="110" class="arrow"/>
+        <polygon points="320,110 310,105 310,115" class="arrow-head"/>
+
+        <line x1="580" y1="110" x2="620" y2="110" class="arrow"/>
+        <polygon points="620,110 610,105 610,115" class="arrow-head"/>
+      </svg>
+    </div>
+
+    <p>Frecuentemente se apoya en una <strong>IR (Intermediate Representation)</strong> para aislar el análisis del lenguaje de los detalles específicos de cada arquitectura.</p>
+  </article>
+</main>
+
+<footer class="footer">
+  <p>© 2025 Portal Web – Teoría de Compiladores · Proyecto académico</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Portal Web – Teoría de Compiladores</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css"/>
+<script defer src="assets/script.js"></script>
+</head>
+<body>
+
+<nav class="nav">
+  <a class="brand" href="index.html" aria-label="Ir a portada"><img src="assets/logo-unibe.png" alt="UNIBE" style="height:22px; vertical-align:middle; margin-right:8px">Compiladores</a>
+  <button class="nav-toggle" aria-expanded="false" aria-label="Abrir menú" onclick="toggleMenu()">☰</button>
+  <ul class="nav-menu" id="nav-menu">
+    <li><a href="index.html">Portada</a></li>
+    <li><a href="definiciones.html">Definiciones y Vínculos</a></li>
+    <li><a href="estructura.html">Estructura de un Compilador</a></li>
+    <li><a href="generacion-codigo.html">Generación de Código</a></li>
+    <li><a href="fases.html">Fases de Compilación</a></li>
+    <li><a href="compiladores.html">Compiladores Actuales</a></li>
+    <li><a href="referencias.html">Referencias</a></li>
+  </ul>
+  <button class="mode-toggle" aria-label="Cambiar tema" onclick="toggleTheme()">🌗</button>
+</nav>
+
+<main class="container">
+  <article class="prose">
+    <h1>Referencias</h1>
+    <ul>
+      <li>Aho, A., Lam, M., Sethi, R., Ullman, J. <em>Compilers: Principles, Techniques, and Tools</em> (2ª ed.).</li>
+      <li><a href="https://llvm.org/" target="_blank" rel="noopener">LLVM Project</a></li>
+      <li><a href="https://clang.llvm.org/" target="_blank" rel="noopener">Clang: a C language family frontend for LLVM</a></li>
+      <li><a href="https://gcc.gnu.org/" target="_blank" rel="noopener">GCC, the GNU Compiler Collection</a></li>
+      <li><a href="https://docs.microsoft.com/cpp/" target="_blank" rel="noopener">MSVC C/C++ Docs</a></li>
+      <li><a href="https://docs.oracle.com/javase/specs/" target="_blank" rel="noopener">Java Language & JVM Specs</a></li>
+      <li><a href="https://doc.rust-lang.org/" target="_blank" rel="noopener">The Rust Programming Language</a></li>
+      <li><a href="https://go.dev/doc/" target="_blank" rel="noopener">Go Documentation</a></li>
+      <li><a href="https://kotlinlang.org/docs/home.html" target="_blank" rel="noopener">Kotlin Docs</a></li>
+      <li><a href="https://www.typescriptlang.org/docs/" target="_blank" rel="noopener">TypeScript Docs</a></li>
+    </ul>
+    <p>Todos los enlaces son autoenlazables y apuntan a fuentes primarias u oficiales.</p>
+  </article>
+</main>
+
+<footer class="footer">
+  <p>© 2025 Portal Web – Teoría de Compiladores · Proyecto académico</p>
+</footer>
+
+</body>
+</html>

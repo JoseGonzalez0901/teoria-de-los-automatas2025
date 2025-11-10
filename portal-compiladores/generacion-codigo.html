@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Portal Web – Teoría de Compiladores</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css"/>
+<script defer src="assets/script.js"></script>
+</head>
+<body>
+
+<nav class="nav">
+  <a class="brand" href="index.html" aria-label="Ir a portada"><img src="assets/logo-unibe.png" alt="UNIBE" style="height:22px; vertical-align:middle; margin-right:8px">Compiladores</a>
+  <button class="nav-toggle" aria-expanded="false" aria-label="Abrir menú" onclick="toggleMenu()">☰</button>
+  <ul class="nav-menu" id="nav-menu">
+    <li><a href="index.html">Portada</a></li>
+    <li><a href="definiciones.html">Definiciones y Vínculos</a></li>
+    <li><a href="estructura.html">Estructura de un Compilador</a></li>
+    <li><a href="generacion-codigo.html">Generación de Código</a></li>
+    <li><a href="fases.html">Fases de Compilación</a></li>
+    <li><a href="compiladores.html">Compiladores Actuales</a></li>
+    <li><a href="referencias.html">Referencias</a></li>
+  </ul>
+  <button class="mode-toggle" aria-label="Cambiar tema" onclick="toggleTheme()">🌗</button>
+</nav>
+
+<main class="container">
+  <article class="prose">
+    <h1>Generación de código intermedio y final</h1>
+    <h2>Código intermedio (IR)</h2>
+    <p>Es una representación abstracta del programa —como <em>tres direcciones</em>, <em>SSA</em> (Static Single Assignment) o <em>árboles</em>—, diseñada para ser fácil de analizar y optimizar.</p>
+    <ul>
+      <li>Independiente de la arquitectura objetivo.</li>
+      <li>Facilita optimizaciones globales (propagación de constantes, eliminación de código muerto, etc.).</li>
+    </ul>
+
+    <h2>Código objeto / final</h2>
+    <p>Es el resultado específico para una plataforma objetivo (por ejemplo, x86_64, ARM). Incluye la selección de instrucciones, asignación de registros y ensamblado/enlazado.</p>
+
+    <h3>Ejemplo conceptual</h3>
+    <pre><code>// Fuente (alto nivel)
+a = b + c * d;
+
+// IR (tres direcciones)
+t1 = c * d
+a  = b + t1
+
+// Ensamblador (esquemático)
+mul r2, rC, rD
+add rA, rB, r2</code></pre>
+  </article>
+</main>
+
+<footer class="footer">
+  <p>© 2025 Portal Web – Teoría de Compiladores · Proyecto académico</p>
+</footer>
+
+</body>
+</html>
